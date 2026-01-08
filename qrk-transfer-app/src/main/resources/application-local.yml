@@ -1,0 +1,28 @@
+quarkus:
+  http:
+    port: 8091
+  spring-cloud-config:
+    enabled: false
+  rest-client:
+    connect-timeout: 5000
+    read-timeout: 5000
+    logging:
+      scope: request-response
+    exchange-rate:
+      url: https://free.e-api.net.pe
+  datasource:
+    db-kind: postgresql
+    jdbc:
+      url: jdbc:postgresql://localhost:5432/nsqlquarkus
+      driver: org.postgresql.Driver
+      initial-size: 1
+      min-size: 1
+      max-size: 10
+    username: postgres
+    password: postgres
+  hibernate-orm:
+    schema-management:
+      strategy: validate
+    log:
+      format-sql: false
+      sql: false

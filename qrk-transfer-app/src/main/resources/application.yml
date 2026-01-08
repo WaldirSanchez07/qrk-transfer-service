@@ -1,0 +1,4 @@
+# YAML base
+quarkus:
+  application:
+    name: qrk-transfer-service
